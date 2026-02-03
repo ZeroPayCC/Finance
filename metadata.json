@@ -1,0 +1,5 @@
+{
+  "name": "Finance Master Dashboard",
+  "description": "A comprehensive financial dashboard connecting to Google Sheets via Apps Script for exchange rate tracking, analytics, and automation.",
+  "requestFramePermissions": []
+}
